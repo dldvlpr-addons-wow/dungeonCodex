@@ -1,5 +1,24 @@
 # Dungeon Codex
 
+## 2.0.0
+
+AeonDungeonJournal becomes Dungeon Codex, rebuilt on Dungeon Maps Navigation (DungeonNav). Settings of 1.x are not
+carried over (new saved variables `DungeonCodexDB` and `DungeonCodexCharDB`).
+
+### New
+- **Dungeon and raid plans**, level by level, with the player's position.
+- **Illustrated maps** in place of the plan: Blizzard's, and Dungeon Journal's for Forever dungeons (option
+  "Illustrated dungeon maps").
+- **Boss pins** with portraits, loot per boss, killed bosses checked.
+- **Raids**: bosses and loot from AtlasLoot Classic.
+- **Minimap overlay**: nearby living bosses, next boss on the minimap edge when far.
+- **Route recording** (`/codex record`, `/codex clear`, `/codex route`).
+- **Quest panel** for the dungeon quests in the quest log (`/codex quests`).
+- More bosses and loot from Dungeon Journal.
+
+### Removed
+- Journal window of 1.x: boss abilities, loot search, wishlist, quest list with rewards, group sharing.
+
 ## 1.4
 
 ### New

@@ -1,0 +1,25 @@
+## Interface: 16001
+## Title: Dungeon Codex
+## Notes: Maps of every dungeon and raid, level by level, with bosses, loot and your position.
+## IconTexture: Interface\Icons\INV_Misc_Map_01
+## Version: 2.0.0
+## X-Curse-Project-ID: 1715265
+## SavedVariables: DungeonCodexDB
+## SavedVariablesPerCharacter: DungeonCodexCharDB
+
+Data.lua
+Encounters.lua
+RaidEncounters.lua
+Anchors.lua
+Locator.lua
+Guide.lua
+FloorArtData.lua
+ForeverArtData.lua
+BakedPortraits.lua
+FloorArt.lua
+Look.lua
+Kills.lua
+DungeonCodex.lua
+Loot.lua
+Route.lua
+Quests.lua

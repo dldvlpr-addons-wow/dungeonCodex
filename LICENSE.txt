@@ -1,0 +1,30 @@
+Dungeon Codex
+Based on Dungeon Maps Navigation (DungeonNav) 1.10.0, modified: minimap overlay, route recording and quest list added.
+Raid bosses and loot (RaidEncounters.lua) taken from AtlasLoot Classic by sliccer, GPL 2.
+Forever dungeon maps (ForeverArtData.lua, Media\Maps), boss portraits (BakedPortraits.lua, Media\Portraits) and some rare
+bosses and loot taken from Dungeon Journal by Exehn, used with the author's agreement; its maps are drawn after
+eintr.net's Classic Dungeon Walkthrough.
+Distributed under the same licence, GPL 2, notice of the original kept below.
+
+Dungeon Maps Navigation (DungeonNav)
+GPL 2
+
+The addon is provided "as is", without warranty of any kind. The author is not liable for any claim, damage or loss
+arising from its use.
+
+
+Third-party content
+-------------------
+
+Wowhead
+  The boss loot tables and some of the boss and rare locations are based on data from Wowhead
+  (https://www.wowhead.com/forever). That data belongs to Wowhead. The addon also links to Wowhead pages.
+  DungeonNav is not affiliated with or endorsed by Wowhead.
+
+Blizzard Entertainment
+  World of Warcraft and all game content the addon uses or shows, including textures, icons, maps, map coordinates
+  and the names of zones, creatures and items, are the property of Blizzard Entertainment, Inc. The addon uses the
+  textures of the installed game; it also carries boss portraits rendered from the game's creature models
+  (Media\Portraits, from Dungeon Journal). World of Warcraft, Warcraft and Blizzard
+  Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. in the U.S. and/or other
+  countries. DungeonNav is not affiliated with or endorsed by Blizzard Entertainment.

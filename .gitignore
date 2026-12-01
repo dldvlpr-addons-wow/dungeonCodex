@@ -1,5 +1,8 @@
-# Archive de publication : reconstruite à la demande, pas versionnée.
-AeonDungeonJournal-*.zip
+# Release archives: rebuilt on demand, not versioned.
+*.zip
+.release/
 
-# Sources téléchargées pour tools/generate_data.py : dossier de travail, pas versionné.
-tools/work/
+.DS_Store
+
+# Claude Code local files and agent memory.
+.claude/
